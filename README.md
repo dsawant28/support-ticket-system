@@ -115,8 +115,8 @@ Full interactive docs at `/docs` once the backend is running.
 ## Assumptions
 
 - Ticket IDs are UUIDs, not auto-increment integers (safer to expose in URLs).
-- No authentication — out of scope; all agents share one view.
+- No authentication; all agents share one view.
 - Search matches customer name or subject only (not description).
 - Comments are internal-only; there's no customer-facing reply feature.
-- No delete endpoints for tickets/comments (not required by spec).
+- No delete endpoints for tickets/comments.
 - CORS is restricted to `localhost:5173` (Vite's default dev port).
